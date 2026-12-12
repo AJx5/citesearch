@@ -1,0 +1,551 @@
+{
+ "retrieval": {
+  "bm25": {
+   "recall@1": 0.833,
+   "recall@3": 0.958,
+   "MRR": 0.906,
+   "not_rank_1": [
+    [
+     "q03",
+     2
+    ],
+    [
+     "q06",
+     2
+    ],
+    [
+     "q20",
+     4
+    ],
+    [
+     "q22",
+     2
+    ]
+   ]
+  },
+  "tfidf": {
+   "recall@1": 0.792,
+   "recall@3": 0.958,
+   "MRR": 0.878,
+   "not_rank_1": [
+    [
+     "q03",
+     3
+    ],
+    [
+     "q06",
+     2
+    ],
+    [
+     "q07",
+     2
+    ],
+    [
+     "q20",
+     4
+    ],
+    [
+     "q22",
+     2
+    ]
+   ]
+  }
+ },
+ "answers": {
+  "summary": {
+   "model": "llama3.1:8b",
+   "answerable_answered": "23/24",
+   "unanswerable_abstained": "6/6",
+   "sentences_validly_cited": "40/45",
+   "sentences_grounded": "32/45"
+  },
+  "rows": [
+   {
+    "id": "q01",
+    "answerable": true,
+    "abstained": false,
+    "text": "Removing from the front of a Python list is slow because every remaining element shifts left, so a circular array or collections.deque is used instead [1]. This is because the operation has a time complexity that is not constant, which is a requirement for a queue [1]. A circular array or collections.deque can provide constant-time enqueue and dequeue operations [1].",
+    "sources": [
+     "stacks-and-queues#3",
+     "heaps#4",
+     "stacks-and-queues#2"
+    ],
+    "gold_retrieved": true,
+    "sentences": 3,
+    "cited": 3,
+    "valid": 3,
+    "grounded": 2,
+    "unsupported": [
+     "This is because the operation has a time complexity that is not constant, which is a requirement for a queue [1]."
+    ]
+   },
+   {
+    "id": "q02",
+    "answerable": true,
+    "abstained": false,
+    "text": "To check whether parentheses are balanced, push every opening bracket and pop when a closing bracket arrives; the expression is balanced if every pop matches and the stack ends empty [1].",
+    "sources": [
+     "stacks-and-queues#2",
+     "linked-lists#4",
+     "trees#4"
+    ],
+    "gold_retrieved": true,
+    "sentences": 1,
+    "cited": 1,
+    "valid": 1,
+    "grounded": 1,
+    "unsupported": []
+   },
+   {
+    "id": "q03",
+    "answerable": true,
+    "abstained": false,
+    "text": "Breadth-first search explores all neighbours at the current distance before moving further, using a queue, and so finds shortest paths in unweighted graphs [2].",
+    "sources": [
+     "graphs#3",
+     "graphs#2",
+     "linked-lists#1"
+    ],
+    "gold_retrieved": true,
+    "sentences": 1,
+    "cited": 1,
+    "valid": 1,
+    "grounded": 1,
+    "unsupported": []
+   },
+   {
+    "id": "q04",
+    "answerable": true,
+    "abstained": false,
+    "text": "The fact that each node in a doubly linked list points to the previous node makes deleting a node in constant time possible when you already hold a reference to it [1]. This is because you can directly access the previous node and update its reference to skip the node being deleted. This allows for fast removal of nodes [1].",
+    "sources": [
+     "linked-lists#2",
+     "linked-lists#1",
+     "linked-lists#3"
+    ],
+    "gold_retrieved": true,
+    "sentences": 3,
+    "cited": 2,
+    "valid": 2,
+    "grounded": 1,
+    "unsupported": [
+     "This allows for fast removal of nodes [1]."
+    ]
+   },
+   {
+    "id": "q05",
+    "answerable": true,
+    "abstained": false,
+    "text": "Arrays are usually faster than linked lists in practice because elements sit next to each other in memory, making dynamic arrays give constant-time access by index and friendly to the CPU cache [1]. This is in contrast to linked lists, where nodes may be scattered across memory, making them slower in practice [1]. For most everyday tasks, an array-based list is faster in practice [1].",
+    "sources": [
+     "linked-lists#3",
+     "linked-lists#2",
+     "linked-lists#1"
+    ],
+    "gold_retrieved": true,
+    "sentences": 3,
+    "cited": 3,
+    "valid": 3,
+    "grounded": 3,
+    "unsupported": []
+   },
+   {
+    "id": "q06",
+    "answerable": true,
+    "abstained": false,
+    "text": "When two different keys land in the same bucket, this is a collision [2]. Separate chaining stores a small list in each bucket, while open addressing probes other slots in the array [2].",
+    "sources": [
+     "hash-tables#1",
+     "hash-tables#2",
+     "stacks-and-queues#1"
+    ],
+    "gold_retrieved": true,
+    "sentences": 2,
+    "cited": 2,
+    "valid": 2,
+    "grounded": 2,
+    "unsupported": []
+   },
+   {
+    "id": "q07",
+    "answerable": true,
+    "abstained": false,
+    "text": "A hash table grows when the load factor passes a threshold, typically between 0.5 to 0.75 [1]. This is because as the load factor rises, collisions become more frequent and operations slow down, so the table needs to grow to maintain efficiency [1]. Despite the occasional resize, insertion is still constant time on average due to the rarity of resizes, making it an amortized bound [1].",
+    "sources": [
+     "hash-tables#3",
+     "hash-tables#1",
+     "complexity#3"
+    ],
+    "gold_retrieved": true,
+    "sentences": 3,
+    "cited": 3,
+    "valid": 3,
+    "grounded": 2,
+    "unsupported": [
+     "Despite the occasional resize, insertion is still constant time on average due to the rarity of resizes, making it an amortized bound [1]."
+    ]
+   },
+   {
+    "id": "q08",
+    "answerable": true,
+    "abstained": false,
+    "text": "A tuple can be a dict key because keys must be immutable, and a tuple is immutable, whereas a list is mutable and therefore cannot be a dict key [1].",
+    "sources": [
+     "hash-tables#4",
+     "trees#3",
+     "heaps#1"
+    ],
+    "gold_retrieved": true,
+    "sentences": 1,
+    "cited": 1,
+    "valid": 1,
+    "grounded": 0,
+    "unsupported": [
+     "A tuple can be a dict key because keys must be immutable, and a tuple is immutable, whereas a list is mutable and therefore cannot be a dict key [1]."
+    ]
+   },
+   {
+    "id": "q09",
+    "answerable": true,
+    "abstained": false,
+    "text": "An inorder traversal of a binary search tree lists the keys in sorted order [1]. This is because it visits the left subtree, then the node, then the right subtree [2].",
+    "sources": [
+     "trees#3",
+     "trees#2",
+     "linked-lists#2"
+    ],
+    "gold_retrieved": true,
+    "sentences": 2,
+    "cited": 2,
+    "valid": 2,
+    "grounded": 2,
+    "unsupported": []
+   },
+   {
+    "id": "q10",
+    "answerable": true,
+    "abstained": false,
+    "text": "AVL and red-black trees restructure themselves with rotations or node splits to keep the height logarithmic, so search, insert and delete all stay O(log n) [1].",
+    "sources": [
+     "trees#4",
+     "stacks-and-queues#1",
+     "trees#3"
+    ],
+    "gold_retrieved": true,
+    "sentences": 1,
+    "cited": 1,
+    "valid": 1,
+    "grounded": 1,
+    "unsupported": []
+   },
+   {
+    "id": "q11",
+    "answerable": true,
+    "abstained": false,
+    "text": "The height of a tree is the largest depth of any node [1]. The depth of a node is the number of edges from the root to it [1].",
+    "sources": [
+     "trees#1",
+     "trees#3",
+     "trees#4"
+    ],
+    "gold_retrieved": true,
+    "sentences": 2,
+    "cited": 2,
+    "valid": 2,
+    "grounded": 2,
+    "unsupported": []
+   },
+   {
+    "id": "q12",
+    "answerable": true,
+    "abstained": false,
+    "text": "The children of array index i live at 2i+1 and 2i+2. [1]",
+    "sources": [
+     "heaps#2",
+     "trees#1",
+     "trees#2"
+    ],
+    "gold_retrieved": true,
+    "sentences": 1,
+    "cited": 1,
+    "valid": 1,
+    "grounded": 1,
+    "unsupported": []
+   },
+   {
+    "id": "q13",
+    "answerable": true,
+    "abstained": false,
+    "text": "Bottom-up heap construction takes only O(n), which is faster than n separate insertions [1].",
+    "sources": [
+     "heaps#3",
+     "heaps#4",
+     "hash-tables#4"
+    ],
+    "gold_retrieved": true,
+    "sentences": 1,
+    "cited": 1,
+    "valid": 1,
+    "grounded": 1,
+    "unsupported": []
+   },
+   {
+    "id": "q14",
+    "answerable": true,
+    "abstained": false,
+    "text": "To get a max-heap out of Python's heapq, you can push negated keys, as stated in [1]. This is because Python's heapq module implements a min-heap on an ordinary list, and by negating the keys, you effectively turn it into a max-heap.",
+    "sources": [
+     "heaps#4",
+     "heaps#2",
+     "sorting#4"
+    ],
+    "gold_retrieved": true,
+    "sentences": 2,
+    "cited": 1,
+    "valid": 1,
+    "grounded": 1,
+    "unsupported": []
+   },
+   {
+    "id": "q15",
+    "answerable": true,
+    "abstained": false,
+    "text": "You should use an adjacency list when the graph is sparse, as it uses memory proportional to V plus E, which suits sparse graphs [1]. This is because an adjacency matrix always needs memory proportional to V squared, which can be inefficient for large graphs.",
+    "sources": [
+     "graphs#1",
+     "hash-tables#2",
+     "graphs#2"
+    ],
+    "gold_retrieved": true,
+    "sentences": 2,
+    "cited": 1,
+    "valid": 1,
+    "grounded": 1,
+    "unsupported": []
+   },
+   {
+    "id": "q16",
+    "answerable": true,
+    "abstained": false,
+    "text": "Dijkstra's algorithm fails with negative weights because it breaks its greedy assumption. This is because the algorithm assumes that the shortest path to a vertex is always through the vertex with the smallest known distance, which is no longer true when edge weights can be negative. [1]",
+    "sources": [
+     "graphs#3",
+     "graphs#4",
+     "heaps#1"
+    ],
+    "gold_retrieved": true,
+    "sentences": 2,
+    "cited": 1,
+    "valid": 1,
+    "grounded": 0,
+    "unsupported": [
+     "This is because the algorithm assumes that the shortest path to a vertex is always through the vertex with the smallest known distance, which is no longer true when edge weights can be negative. [1]"
+    ]
+   },
+   {
+    "id": "q17",
+    "answerable": true,
+    "abstained": false,
+    "text": "You can schedule tasks that have prerequisites by using a topological sort, which orders the vertices of a directed acyclic graph so that every edge points forward [1]. This is useful for scheduling tasks with prerequisites.",
+    "sources": [
+     "graphs#4",
+     "stacks-and-queues#4",
+     "linked-lists#3"
+    ],
+    "gold_retrieved": true,
+    "sentences": 2,
+    "cited": 1,
+    "valid": 1,
+    "grounded": 1,
+    "unsupported": []
+   },
+   {
+    "id": "q18",
+    "answerable": true,
+    "abstained": false,
+    "text": "Insertion sort is fast on nearly sorted input, taking O(n) time in such cases. [1]",
+    "sources": [
+     "sorting#1",
+     "sorting#3",
+     "sorting#4"
+    ],
+    "gold_retrieved": true,
+    "sentences": 1,
+    "cited": 1,
+    "valid": 1,
+    "grounded": 1,
+    "unsupported": []
+   },
+   {
+    "id": "q19",
+    "answerable": true,
+    "abstained": false,
+    "text": "Merge sort is stable, meaning equal keys keep their original order [1]. It needs extra memory for merging [1]. The extra memory needed is not specified in the sources, but it is mentioned that it uses memory proportional to V squared when implemented as an adjacency matrix, which is not relevant to merge sort [3].",
+    "sources": [
+     "sorting#2",
+     "sorting#4",
+     "graphs#1"
+    ],
+    "gold_retrieved": true,
+    "sentences": 3,
+    "cited": 3,
+    "valid": 3,
+    "grounded": 2,
+    "unsupported": [
+     "The extra memory needed is not specified in the sources, but it is mentioned that it uses memory proportional to V squared when implemented as an adjacency matrix, which is not relevant to merge sort [3]."
+    ]
+   },
+   {
+    "id": "q20",
+    "answerable": true,
+    "abstained": true,
+    "text": "I don't know based on these notes.",
+    "sources": [
+     "hash-tables#4",
+     "sorting#4",
+     "sorting#1"
+    ],
+    "gold_retrieved": false
+   },
+   {
+    "id": "q21",
+    "answerable": true,
+    "abstained": false,
+    "text": "No, any sorting algorithm that only compares pairs of elements needs at least Omega(n log n) comparisons in the worst case, but some algorithms like counting sort and radix sort can beat this bound by using the structure of integer keys instead of comparisons [1]. Merge sort, which is a recursive algorithm, also has a time complexity of O(n log n) [2][3]. Therefore, it is not possible for any sorting algorithm to beat n log n [1].",
+    "sources": [
+     "sorting#4",
+     "complexity#4",
+     "sorting#2"
+    ],
+    "gold_retrieved": true,
+    "sentences": 3,
+    "cited": 3,
+    "valid": 3,
+    "grounded": 2,
+    "unsupported": [
+     "Therefore, it is not possible for any sorting algorithm to beat n log n [1]."
+    ]
+   },
+   {
+    "id": "q22",
+    "answerable": true,
+    "abstained": false,
+    "text": "We drop constants in Big-O because the growth rate dominates for large inputs [2]. This is because measuring wall-clock time depends on the machine, the language, and the input, so algorithms are compared by how their number of primitive operations grows with the input size n [2].",
+    "sources": [
+     "complexity#2",
+     "complexity#1",
+     "complexity#4"
+    ],
+    "gold_retrieved": true,
+    "sentences": 2,
+    "cited": 2,
+    "valid": 2,
+    "grounded": 2,
+    "unsupported": []
+   },
+   {
+    "id": "q23",
+    "answerable": true,
+    "abstained": false,
+    "text": "Appending to a dynamic array costs constant time until the array is full, when everything is copied into an array twice as large [1]. Spread over many appends, the total copying is linear, so each append costs constant amortized time [1]. This is because the occasional expensive resize is averaged out over many operations, making each append constant time on average [1].",
+    "sources": [
+     "complexity#3",
+     "stacks-and-queues#1",
+     "linked-lists#3"
+    ],
+    "gold_retrieved": true,
+    "sentences": 3,
+    "cited": 3,
+    "valid": 3,
+    "grounded": 3,
+    "unsupported": []
+   },
+   {
+    "id": "q24",
+    "answerable": true,
+    "abstained": false,
+    "text": "T(n) = 2T(n/2) + O(n), which solves to O(n log n) [2].",
+    "sources": [
+     "complexity#4",
+     "sorting#2",
+     "sorting#4"
+    ],
+    "gold_retrieved": true,
+    "sentences": 1,
+    "cited": 1,
+    "valid": 1,
+    "grounded": 0,
+    "unsupported": [
+     "T(n) = 2T(n/2) + O(n), which solves to O(n log n) [2]."
+    ]
+   },
+   {
+    "id": "u01",
+    "answerable": false,
+    "abstained": true,
+    "text": "I don't know based on these notes.",
+    "sources": [
+     "sorting#1",
+     "stacks-and-queues#3"
+    ],
+    "gold_retrieved": false
+   },
+   {
+    "id": "u02",
+    "answerable": false,
+    "abstained": true,
+    "text": "I don't know based on these notes.",
+    "sources": [
+     "trees#1",
+     "sorting#4",
+     "heaps#2"
+    ],
+    "gold_retrieved": false
+   },
+   {
+    "id": "u03",
+    "answerable": false,
+    "abstained": true,
+    "text": "I don't know based on these notes.",
+    "sources": [],
+    "gold_retrieved": false
+   },
+   {
+    "id": "u04",
+    "answerable": false,
+    "abstained": true,
+    "text": "I don't know based on these notes.",
+    "sources": [
+     "complexity#1",
+     "complexity#4",
+     "complexity#3"
+    ],
+    "gold_retrieved": false
+   },
+   {
+    "id": "u05",
+    "answerable": false,
+    "abstained": true,
+    "text": "I don't know based on these notes.",
+    "sources": [
+     "hash-tables#1",
+     "stacks-and-queues#1",
+     "linked-lists#4"
+    ],
+    "gold_retrieved": false
+   },
+   {
+    "id": "u06",
+    "answerable": false,
+    "abstained": true,
+    "text": "I don't know based on these notes.",
+    "sources": [
+     "sorting#2",
+     "heaps#1",
+     "graphs#1"
+    ],
+    "gold_retrieved": false
+   }
+  ]
+ }
+}

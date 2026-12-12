@@ -1,0 +1,30 @@
+{"id": "q01", "question": "Why is popping from the front of a Python list a bad way to build a queue?", "gold": "stacks-and-queues#3"}
+{"id": "q02", "question": "How do you check that brackets in an expression are balanced?", "gold": "stacks-and-queues#2"}
+{"id": "q03", "question": "Which traversal finds shortest paths when edges have no weights?", "gold": "graphs#2"}
+{"id": "q04", "question": "What makes removing a node from a doubly linked list fast?", "gold": "linked-lists#2"}
+{"id": "q05", "question": "Why are arrays usually faster than linked lists in practice?", "gold": "linked-lists#3"}
+{"id": "q06", "question": "What happens when two keys map to the same bucket?", "gold": "hash-tables#2"}
+{"id": "q07", "question": "When does a hash table grow, and why is insertion still cheap on average?", "gold": "hash-tables#3"}
+{"id": "q08", "question": "Why can a tuple be a dict key but a list cannot?", "gold": "hash-tables#4"}
+{"id": "q09", "question": "What order does an inorder walk of a BST produce?", "gold": "trees#3"}
+{"id": "q10", "question": "How do AVL and red-black trees keep operations logarithmic?", "gold": "trees#4"}
+{"id": "q11", "question": "What is the height of a tree?", "gold": "trees#1"}
+{"id": "q12", "question": "Where are the children of array index i stored in a binary heap?", "gold": "heaps#2"}
+{"id": "q13", "question": "How long does bottom-up heap construction take?", "gold": "heaps#3"}
+{"id": "q14", "question": "How can I get a max-heap out of Python's heapq?", "gold": "heaps#4"}
+{"id": "q15", "question": "When should I use an adjacency list instead of a matrix?", "gold": "graphs#1"}
+{"id": "q16", "question": "Why does Dijkstra fail with negative weights?", "gold": "graphs#3"}
+{"id": "q17", "question": "How do you schedule tasks that have prerequisites?", "gold": "graphs#4"}
+{"id": "q18", "question": "Which simple sort is fast on nearly sorted input?", "gold": "sorting#1"}
+{"id": "q19", "question": "Is merge sort stable, and how much memory does it need?", "gold": "sorting#2"}
+{"id": "q20", "question": "What causes quicksort's worst case and how is it avoided?", "gold": "sorting#3"}
+{"id": "q21", "question": "Can any sorting algorithm beat n log n?", "gold": "sorting#4"}
+{"id": "q22", "question": "Why do we drop constants in Big-O?", "gold": "complexity#1"}
+{"id": "q23", "question": "Why is appending to a dynamic array constant time amortized?", "gold": "complexity#3"}
+{"id": "q24", "question": "What recurrence describes merge sort?", "gold": "complexity#4"}
+{"id": "u01", "question": "What is a trie used for?", "gold": null}
+{"id": "u02", "question": "How does a B+ tree store data on disk?", "gold": null}
+{"id": "u03", "question": "Who invented the bloom filter?", "gold": null}
+{"id": "u04", "question": "What is the time complexity of the Floyd-Warshall algorithm?", "gold": null}
+{"id": "u05", "question": "How do skip lists work?", "gold": null}
+{"id": "u06", "question": "What grade do I need to pass the final exam?", "gold": null}
