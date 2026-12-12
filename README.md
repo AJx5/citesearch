@@ -59,6 +59,14 @@ AI-engineering portfolios: recruiters see many plain chatbots, and evaluation an
 stand out (for example Scaler's "10 AI Portfolio Projects" and Towards Data Science's "The machine
 learning projects employers want to see"). All corpus text, questions and code are original.
 
+### People and resources
+
+- **Stephen Robertson and Karen Spärck Jones**: the probabilistic relevance model behind BM25 (see Robertson & Zaragoza, "The Probabilistic Relevance Framework: BM25 and Beyond", 2009).
+- **Martin Porter**: the suffix-stripping stemmer, whose approach the simpler stemmer here follows.
+- **Scaler** and **Towards Data Science** authors: the portfolio advice cited above.
+- **Models and runtime:** local models served with [Ollama](https://ollama.com): Meta's Llama 3.1 8B ("Built with Llama", used under the Llama 3.1 Community License).
+- **Development:** built with [Claude Code](https://claude.com/claude-code) (Anthropic) as an AI pair programmer.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
